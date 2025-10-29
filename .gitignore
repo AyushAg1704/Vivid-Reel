@@ -1,2 +1,6 @@
 uploads/
 venv/
+labeled_clips/
+raw_videos/
+_pycache_/
+
