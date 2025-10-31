@@ -1,0 +1,11 @@
+fastapi
+uvicorn[standard]
+python-multipart
+scenedetect[opencv]
+moviepy
+opencv-python
+numpy<2.3.0
+deepface
+pandas
+scikit-learn
+joblib
