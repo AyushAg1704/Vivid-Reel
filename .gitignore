@@ -1,7 +1,12 @@
-uploads/
+# Python virtual environment
 venv/
-labeled_clips/
-raw_videos/
-_pycache_/
-temp_scenes
 
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.DS_Store
+.env
+temp/
+logs/
+legacy/
