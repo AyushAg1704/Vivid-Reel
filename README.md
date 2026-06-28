@@ -40,8 +40,8 @@ Given multiple short clips from a single event (weddings, birthdays, trips, etc.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone <your-repo-url>
-cd VividReel
+git clone [https://github.com/AyushAg1704/Vivid-Reel.git](https://github.com/AyushAg1704/Vivid-Reel.git)
+cd Vivid-Reel
 ```
 
 ### 2️⃣ Create and Activate a Virtual Environment
