@@ -40,7 +40,7 @@ Given multiple short clips from a single event (weddings, birthdays, trips, etc.
 ### 1️⃣ Clone the Repository
 
 ```bash
-git clone [https://github.com/AyushAg1704/Vivid-Reel.git](https://github.com/AyushAg1704/Vivid-Reel.git)
+git clone https://github.com/AyushAg1704/Vivid-Reel.git
 cd Vivid-Reel
 ```
 
@@ -71,7 +71,7 @@ pip install -r requirements.txt
 ### 4️⃣ Download Face Detection Model
 
 Download the Haar Cascade model for face detection:
-➡️ [https://github.com/opencv/opencv/blob/master/data/haarcascades/haarcascade_frontalface_default.xml](https://github.com/opencv/opencv/blob/master/data/haarcascades/haarcascade_frontalface_default.xml)
+➡️https://github.com/opencv/opencv/blob/master/data/haarcascades/haarcascade_frontalface_default.xml
 Place the `.xml` file in your project’s root directory.
 
 ### 5️⃣ Add Background Music
